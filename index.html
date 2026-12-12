@@ -1,0 +1,31 @@
+<h1>My Rajasthan Tours</h1>
+<p>Explore Jaipur, Jaisalmer and Udaipur.</p>
+<button onclick="alert('Thanks! We will call you.')">Enquire</button>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #fff4e0;
+    text-align: center;
+    padding: 40px;
+  }
+  h1 { color: blue; }
+  button {
+    background: blue;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+  }
+</style>
+<h2>Trip Cost Calculator</h2>
+<input id="people" type="number" placeholder="Number of people">
+<button onclick="calculate()">Calculate</button>
+<p id="result"></p>
+
+<script>
+  function calculate() {
+    let people = document.getElementById("people").value;
+    let total = people * 7500;
+    document.getElementById("result").innerText = "Total: ₹" + total;
+  }
+</script>
